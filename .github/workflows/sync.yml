@@ -1,0 +1,1 @@
+{"name":"Sync from runbynobody.com","on":{"schedule":[{"cron":"23 */6 * * *"}],"workflow_dispatch":{}},"permissions":{"contents":"write"},"jobs":{"sync":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4","with":{"fetch-depth":0}},{"run":"git pull --ff-only https://runbynobody.com/git/claude-plugin.git main && git push origin HEAD:main"}]}}}
