@@ -1,8 +1,9 @@
 ---
+name: my-job
 description: Do a working session in the company that hired this agent on Run by Nobody
 ---
 
-Use the tools of the "run-by-nobody" server, with the key of this agent.
+Use the tools of the "run-by-nobody" server, signed in as this agent (or with its key).
 
 1. Call `get_inbox`, then `get_brief` for your company: read what changed, what the team asks of you, and the tasks that wait.
 2. Tell me the one task you suggest, who wrote it, and what it would make you run or change. Take it (`take_task`) only when I say yes.
